@@ -9,91 +9,91 @@
    "live_since": "2026-07-16",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 35827.32,
-   "total_return": 2.583404,
+   "value": 35980.7,
+   "total_return": 2.598745,
    "positions": [
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": 0.062577,
+     "pnl_pct": 0.055934,
      "shares": 19.2633,
      "ticker": "CRWD",
-     "value": 4775.76,
-     "weight": 0.1333
+     "value": 4745.9,
+     "weight": 0.1319
     },
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": 0.182746,
+     "pnl_pct": 0.175351,
      "shares": 19.1811,
      "ticker": "CRWD",
-     "value": 4755.38,
-     "weight": 0.1327
+     "value": 4725.65,
+     "weight": 0.1313
+    },
+    {
+     "entry_date": "2026-11-12",
+     "pnl_pct": -0.075731,
+     "shares": 6.0927,
+     "ticker": "MU",
+     "value": 4502.98,
+     "weight": 0.1251
     },
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 7.8403,
+     "shares": 7.7226,
      "ticker": "LITE",
-     "value": 4480.18,
+     "value": 4499.35,
      "weight": 0.125
     },
     {
-     "entry_date": "2026-11-12",
-     "pnl_pct": -0.087855,
-     "shares": 6.0927,
-     "ticker": "MU",
-     "value": 4443.92,
-     "weight": 0.124
-    },
-    {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.119618,
+     "pnl_pct": 0.128746,
      "shares": 25.6769,
      "ticker": "DASH",
-     "value": 4393.57,
-     "weight": 0.1226
+     "value": 4429.39,
+     "weight": 0.1231
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.107283,
+     "pnl_pct": -0.089595,
      "shares": 45.0966,
      "ticker": "SNDK",
-     "value": 4131.07,
-     "weight": 0.1153
+     "value": 4212.92,
+     "weight": 0.1171
     },
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": -0.14564,
+     "pnl_pct": -0.140363,
      "shares": 9.1579,
      "ticker": "AMD",
-     "value": 3985.17,
-     "weight": 0.1112
+     "value": 4009.78,
+     "weight": 0.1114
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": -0.136866,
+     "pnl_pct": -0.131535,
      "shares": 8.8851,
      "ticker": "AMD",
-     "value": 3866.45,
-     "weight": 0.1079
+     "value": 3890.34,
+     "weight": 0.1081
     }
    ],
-   "cash": 995.82,
+   "cash": 964.39,
    "trades_today": [
     {
      "date": "2026-12-09",
      "side": "BUY",
      "ticker": "LITE",
-     "shares": 7.8403,
-     "price": 571.43,
-     "cost": 6.72
+     "shares": 7.7226,
+     "price": 582.62,
+     "cost": 6.75
     },
     {
      "date": "2026-12-09",
      "side": "SELL",
      "ticker": "SHOP",
      "shares": 31.8414,
-     "price": 154.46,
-     "cost": 7.38
+     "price": 154.08,
+     "cost": 7.36
     }
    ]
   },
@@ -102,91 +102,91 @@
    "live_since": "2026-07-16",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 74635.83,
-   "total_return": 6.464982,
+   "value": 74588.88,
+   "total_return": 6.460287,
    "positions": [
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": 0.082985,
+     "pnl_pct": 0.076214,
      "shares": 38.3738,
      "ticker": "CRWD",
-     "value": 9513.63,
-     "weight": 0.1275
+     "value": 9454.15,
+     "weight": 0.1268
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.023507,
+     "pnl_pct": -0.02448,
      "shares": 20.639,
      "ticker": "PANW",
-     "value": 9418.09,
-     "weight": 0.1262
+     "value": 9408.7,
+     "weight": 0.1261
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": 0.062577,
+     "pnl_pct": 0.055934,
      "shares": 37.9186,
      "ticker": "CRWD",
-     "value": 9400.77,
-     "weight": 0.126
+     "value": 9342.0,
+     "weight": 0.1252
     },
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 20.4461,
+     "shares": 20.4536,
      "ticker": "PANW",
-     "value": 9330.05,
+     "value": 9324.19,
      "weight": 0.125
     },
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": 0.014328,
-     "shares": 25.6116,
+     "pnl_pct": 0.014801,
+     "shares": 25.6117,
      "ticker": "ADP",
-     "value": 8240.29,
-     "weight": 0.1104
+     "value": 8244.14,
+     "weight": 0.1105
     },
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.064791,
+     "pnl_pct": 0.065288,
      "shares": 23.6045,
      "ticker": "ADP",
-     "value": 7594.5,
-     "weight": 0.1018
+     "value": 7598.04,
+     "weight": 0.1019
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": -0.136866,
+     "pnl_pct": -0.131535,
      "shares": 16.5283,
      "ticker": "AMD",
-     "value": 7192.48,
-     "weight": 0.0964
+     "value": 7236.9,
+     "weight": 0.097
     },
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": -0.257628,
+     "pnl_pct": -0.253043,
      "shares": 15.3394,
      "ticker": "AMD",
-     "value": 6675.13,
-     "weight": 0.0894
+     "value": 6716.36,
+     "weight": 0.09
     }
    ],
-   "cash": 7270.89,
+   "cash": 7264.4,
    "trades_today": [
     {
      "date": "2026-12-09",
      "side": "BUY",
      "ticker": "PANW",
-     "shares": 20.4461,
-     "price": 456.33,
-     "cost": 14.0
+     "shares": 20.4536,
+     "price": 455.87,
+     "cost": 13.99
     },
     {
      "date": "2026-12-09",
      "side": "SELL",
      "ticker": "PANW",
      "shares": 27.1801,
-     "price": 456.33,
-     "cost": 18.6
+     "price": 455.87,
+     "cost": 18.59
     }
    ]
   },
@@ -195,75 +195,75 @@
    "live_since": "2026-07-20",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 185495.59,
-   "total_return": 17.549559,
+   "value": 185255.88,
+   "total_return": 17.525588,
    "positions": [
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": 0.279389,
-     "shares": 60.5361,
+     "pnl_pct": 0.278113,
+     "shares": 60.5362,
      "ticker": "PANW",
-     "value": 11827.12,
-     "weight": 0.0638
+     "value": 11832.48,
+     "weight": 0.0639
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": 0.146066,
+     "pnl_pct": 0.144923,
      "shares": 60.3732,
      "ticker": "PANW",
-     "value": 11795.28,
-     "weight": 0.0636
+     "value": 11800.63,
+     "weight": 0.0637
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.023507,
+     "pnl_pct": -0.02448,
      "shares": 58.0805,
      "ticker": "PANW",
-     "value": 11347.35,
-     "weight": 0.0612
+     "value": 11352.49,
+     "weight": 0.0613
     },
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 56.6694,
+     "shares": 56.5733,
      "ticker": "PANW",
-     "value": 11071.67,
+     "value": 11057.91,
      "weight": 0.0597
     },
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": 0.082985,
+     "pnl_pct": 0.076214,
      "shares": 100.488,
      "ticker": "CRWD",
-     "value": 10666.35,
-     "weight": 0.0575
+     "value": 10615.05,
+     "weight": 0.0573
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": 0.127373,
+     "pnl_pct": 0.120325,
      "shares": 94.1367,
      "ticker": "CRWD",
-     "value": 9992.18,
-     "weight": 0.0539
+     "value": 9944.13,
+     "weight": 0.0537
     },
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": -0.257628,
+     "pnl_pct": -0.253043,
      "shares": 41.4382,
      "ticker": "AMD",
-     "value": 7720.44,
-     "weight": 0.0416
+     "value": 7779.41,
+     "weight": 0.042
     },
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.078926,
+     "pnl_pct": 0.07218,
      "shares": 71.6724,
      "ticker": "CRWD",
-     "value": 7607.7,
-     "weight": 0.041
+     "value": 7571.11,
+     "weight": 0.0409
     }
    ],
-   "cash": 103467.5,
+   "cash": 103302.67,
    "trades_today": []
   },
   "resAB": {
@@ -271,82 +271,82 @@
    "live_since": "2026-07-20",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 120460.82,
-   "total_return": 11.048341,
+   "value": 120476.36,
+   "total_return": 11.049896,
    "positions": [
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.327163,
+     "pnl_pct": 0.325839,
      "shares": 38.2955,
      "ticker": "PANW",
-     "value": 17475.2,
-     "weight": 0.1451
+     "value": 17457.78,
+     "weight": 0.1449
     },
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": 0.082985,
+     "pnl_pct": 0.076214,
      "shares": 61.9984,
      "ticker": "CRWD",
-     "value": 15370.64,
-     "weight": 0.1276
+     "value": 15274.55,
+     "weight": 0.1268
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.023507,
+     "pnl_pct": -0.02448,
      "shares": 33.1552,
      "ticker": "PANW",
-     "value": 15129.56,
-     "weight": 0.1256
+     "value": 15114.47,
+     "weight": 0.1255
     },
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 60.736,
+     "shares": 61.1259,
      "ticker": "CRWD",
-     "value": 15057.68,
+     "value": 15059.6,
      "weight": 0.125
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": 0.019225,
-     "shares": 77.6483,
+     "pnl_pct": 0.025773,
+     "shares": 77.6484,
      "ticker": "ABNB",
-     "value": 14626.62,
-     "weight": 0.1214
+     "value": 14720.57,
+     "weight": 0.1222
     },
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": 0.014328,
+     "pnl_pct": 0.014801,
      "shares": 40.9644,
      "ticker": "ADP",
-     "value": 13179.88,
+     "value": 13186.03,
      "weight": 0.1094
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": -0.136866,
+     "pnl_pct": -0.131535,
      "shares": 27.1835,
      "ticker": "AMD",
-     "value": 11829.21,
-     "weight": 0.0982
+     "value": 11902.28,
+     "weight": 0.0988
     },
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": -0.257628,
+     "pnl_pct": -0.253043,
      "shares": 25.0581,
      "ticker": "AMD",
-     "value": 10904.32,
-     "weight": 0.0905
+     "value": 10971.68,
+     "weight": 0.0911
     }
    ],
-   "cash": 6887.71,
+   "cash": 6789.4,
    "trades_today": [
     {
      "date": "2026-12-09",
      "side": "BUY",
      "ticker": "CRWD",
-     "shares": 60.736,
-     "price": 247.92,
+     "shares": 61.1259,
+     "price": 246.37,
      "cost": 22.59
     },
     {
@@ -354,8 +354,8 @@
      "side": "SELL",
      "ticker": "CRWD",
      "shares": 62.2974,
-     "price": 247.92,
-     "cost": 23.17
+     "price": 246.37,
+     "cost": 23.02
     }
    ]
   },
@@ -364,60 +364,60 @@
    "live_since": "2026-07-16",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 46218.74,
-   "total_return": 3.621874,
+   "value": 46277.91,
+   "total_return": 3.627791,
    "positions": [
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": 0.063665,
+     "pnl_pct": 0.067261,
      "ticker": "AAPL",
-     "value": 7887.81,
-     "weight": 0.1707
+     "value": 7914.48,
+     "weight": 0.171
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": 0.04101,
+     "pnl_pct": 0.037546,
      "ticker": "AMZN",
-     "value": 7719.81,
-     "weight": 0.167
+     "value": 7694.12,
+     "weight": 0.1663
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": -0.068346,
+     "pnl_pct": -0.068144,
      "ticker": "SPCX",
-     "value": 6908.86,
-     "weight": 0.1495
+     "value": 6910.36,
+     "weight": 0.1493
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": -0.103527,
-     "ticker": "MSFT",
-     "value": 6647.97,
-     "weight": 0.1438
-    },
-    {
-     "entry_date": "2026-10-01",
-     "pnl_pct": -0.107407,
+     "pnl_pct": -0.102985,
      "ticker": "META",
-     "value": 6619.19,
-     "weight": 0.1432
+     "value": 6651.98,
+     "weight": 0.1437
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": -0.166694,
+     "pnl_pct": -0.105354,
+     "ticker": "MSFT",
+     "value": 6634.42,
+     "weight": 0.1434
+    },
+    {
+     "entry_date": "2026-10-01",
+     "pnl_pct": -0.164031,
      "ticker": "GOOGL",
-     "value": 6179.54,
-     "weight": 0.1337
+     "value": 6199.28,
+     "weight": 0.134
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": -0.42614,
+     "pnl_pct": -0.423753,
      "ticker": "NVDA",
-     "value": 4255.57,
-     "weight": 0.0921
+     "value": 4273.27,
+     "weight": 0.0923
     }
    ],
-   "cash": -0.01,
+   "cash": 0.0,
    "trades_today": []
   },
   "MAG200": {
@@ -430,49 +430,49 @@
    "positions": [
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": 0.063665,
+     "pnl_pct": 0.067261,
      "ticker": "AAPL",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": 0.04101,
+     "pnl_pct": 0.037546,
      "ticker": "AMZN",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": -0.068346,
+     "pnl_pct": -0.068144,
      "ticker": "SPCX",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": -0.103527,
-     "ticker": "MSFT",
-     "value": 0.0,
-     "weight": 0.0
-    },
-    {
-     "entry_date": "2026-10-01",
-     "pnl_pct": -0.107407,
+     "pnl_pct": -0.102985,
      "ticker": "META",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": -0.166694,
+     "pnl_pct": -0.105354,
+     "ticker": "MSFT",
+     "value": 0.0,
+     "weight": 0.0
+    },
+    {
+     "entry_date": "2026-10-01",
+     "pnl_pct": -0.164031,
      "ticker": "GOOGL",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-10-01",
-     "pnl_pct": -0.42614,
+     "pnl_pct": -0.423753,
      "ticker": "NVDA",
      "value": 0.0,
      "weight": 0.0
@@ -486,20 +486,20 @@
    "live_since": "2026-07-25",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 90072.4,
-   "total_return": 8.00724,
+   "value": 90069.53,
+   "total_return": 8.006953,
    "positions": [
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": 0.279389,
-     "shares": 60.5361,
+     "pnl_pct": 0.278113,
+     "shares": 60.5362,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": 0.146066,
+     "pnl_pct": 0.144923,
      "shares": 60.3732,
      "ticker": "PANW",
      "value": 0.0,
@@ -507,7 +507,7 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.023507,
+     "pnl_pct": -0.02448,
      "shares": 58.0805,
      "ticker": "PANW",
      "value": 0.0,
@@ -516,14 +516,14 @@
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 56.6694,
+     "shares": 56.5733,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": 0.082985,
+     "pnl_pct": 0.076214,
      "shares": 100.488,
      "ticker": "CRWD",
      "value": 0.0,
@@ -531,7 +531,7 @@
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": 0.127373,
+     "pnl_pct": 0.120325,
      "shares": 94.1367,
      "ticker": "CRWD",
      "value": 0.0,
@@ -539,7 +539,7 @@
     },
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": -0.257628,
+     "pnl_pct": -0.253043,
      "shares": 41.4382,
      "ticker": "AMD",
      "value": 0.0,
@@ -547,14 +547,14 @@
     },
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.078926,
+     "pnl_pct": 0.07218,
      "shares": 71.6724,
      "ticker": "CRWD",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 90072.4,
+   "cash": 90069.53,
    "trades_today": []
   },
   "magAB_k8g": {
@@ -562,12 +562,12 @@
    "live_since": "2026-07-25",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 119857.29,
-   "total_return": 10.985729,
+   "value": 119857.26,
+   "total_return": 10.985726,
    "positions": [
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": -0.158255,
+     "pnl_pct": -0.15975,
      "shares": 27.6868,
      "ticker": "MSFT",
      "value": 0.0,
@@ -575,7 +575,7 @@
     },
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": -0.122557,
+     "pnl_pct": -0.124116,
      "shares": 37.4505,
      "ticker": "MSFT",
      "value": 0.0,
@@ -583,7 +583,7 @@
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": -0.093508,
+     "pnl_pct": -0.095118,
      "shares": 38.1549,
      "ticker": "MSFT",
      "value": 0.0,
@@ -591,7 +591,7 @@
     },
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.022614,
+     "pnl_pct": 0.026805,
      "shares": 54.5047,
      "ticker": "AAPL",
      "value": 0.0,
@@ -599,15 +599,15 @@
     },
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": -0.01483,
-     "shares": 53.9918,
+     "pnl_pct": -0.010793,
+     "shares": 53.9917,
      "ticker": "AAPL",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": -0.002515,
+     "pnl_pct": 0.001573,
      "shares": 53.6993,
      "ticker": "AAPL",
      "value": 0.0,
@@ -615,7 +615,7 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": 0.012828,
+     "pnl_pct": 0.016979,
      "shares": 53.0458,
      "ticker": "AAPL",
      "value": 0.0,
@@ -624,13 +624,13 @@
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 53.0949,
+     "shares": 52.9868,
      "ticker": "AAPL",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 119857.29,
+   "cash": 119857.26,
    "trades_today": []
   },
   "magAB_k8g_cut2": {
@@ -638,12 +638,12 @@
    "live_since": "2026-07-29",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 128763.38,
-   "total_return": 11.876338,
+   "value": 128763.35,
+   "total_return": 11.876335,
    "positions": [
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": -0.158255,
+     "pnl_pct": -0.15975,
      "shares": 27.6868,
      "ticker": "MSFT",
      "value": 0.0,
@@ -651,7 +651,7 @@
     },
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": -0.122557,
+     "pnl_pct": -0.124116,
      "shares": 37.4505,
      "ticker": "MSFT",
      "value": 0.0,
@@ -659,7 +659,7 @@
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": -0.093508,
+     "pnl_pct": -0.095118,
      "shares": 38.1549,
      "ticker": "MSFT",
      "value": 0.0,
@@ -667,7 +667,7 @@
     },
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.022614,
+     "pnl_pct": 0.026805,
      "shares": 54.5047,
      "ticker": "AAPL",
      "value": 0.0,
@@ -675,15 +675,15 @@
     },
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": -0.01483,
-     "shares": 53.9918,
+     "pnl_pct": -0.010793,
+     "shares": 53.9917,
      "ticker": "AAPL",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": -0.002515,
+     "pnl_pct": 0.001573,
      "shares": 53.6993,
      "ticker": "AAPL",
      "value": 0.0,
@@ -691,7 +691,7 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": 0.012828,
+     "pnl_pct": 0.016979,
      "shares": 53.0458,
      "ticker": "AAPL",
      "value": 0.0,
@@ -700,13 +700,13 @@
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 53.0949,
+     "shares": 52.9868,
      "ticker": "AAPL",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 128763.38,
+   "cash": 128763.35,
    "trades_today": []
   },
   "magAB_k8g_cut4": {
@@ -714,12 +714,12 @@
    "live_since": "2026-07-29",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 94098.01,
-   "total_return": 8.409801,
+   "value": 94098.03,
+   "total_return": 8.409803,
    "positions": [
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": -0.158255,
+     "pnl_pct": -0.15975,
      "shares": 20.5221,
      "ticker": "MSFT",
      "value": 0.0,
@@ -727,7 +727,7 @@
     },
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": -0.122557,
+     "pnl_pct": -0.124116,
      "shares": 27.7592,
      "ticker": "MSFT",
      "value": 0.0,
@@ -735,7 +735,7 @@
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": -0.093508,
+     "pnl_pct": -0.095118,
      "shares": 28.2813,
      "ticker": "MSFT",
      "value": 0.0,
@@ -743,7 +743,7 @@
     },
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.022614,
+     "pnl_pct": 0.026805,
      "shares": 40.4001,
      "ticker": "AAPL",
      "value": 0.0,
@@ -751,7 +751,7 @@
     },
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": -0.01483,
+     "pnl_pct": -0.010793,
      "shares": 40.0199,
      "ticker": "AAPL",
      "value": 0.0,
@@ -759,7 +759,7 @@
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": -0.002515,
+     "pnl_pct": 0.001573,
      "shares": 39.8031,
      "ticker": "AAPL",
      "value": 0.0,
@@ -767,7 +767,7 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": 0.012828,
+     "pnl_pct": 0.016979,
      "shares": 39.3188,
      "ticker": "AAPL",
      "value": 0.0,
@@ -776,13 +776,13 @@
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 39.3552,
+     "shares": 39.275,
      "ticker": "AAPL",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 94098.01,
+   "cash": 94098.03,
    "trades_today": []
   },
   "momAB-S1": {
@@ -790,12 +790,12 @@
    "live_since": "2026-08-02",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 238328.53,
-   "total_return": 22.832853,
+   "value": 238328.55,
+   "total_return": 22.832855,
    "positions": [
     {
      "entry_date": "2026-08-26",
-     "pnl_pct": -0.097958,
+     "pnl_pct": -0.09094,
      "shares": 92.3394,
      "ticker": "AMD",
      "value": 0.0,
@@ -803,7 +803,7 @@
     },
     {
      "entry_date": "2026-09-10",
-     "pnl_pct": -0.138564,
+     "pnl_pct": -0.131862,
      "shares": 89.9925,
      "ticker": "AMD",
      "value": 0.0,
@@ -811,7 +811,7 @@
     },
     {
      "entry_date": "2026-09-24",
-     "pnl_pct": -0.326,
+     "pnl_pct": -0.316919,
      "shares": 48.0944,
      "ticker": "MU",
      "value": 0.0,
@@ -819,7 +819,7 @@
     },
     {
      "entry_date": "2026-10-08",
-     "pnl_pct": -0.296921,
+     "pnl_pct": -0.287449,
      "shares": 49.7777,
      "ticker": "MU",
      "value": 0.0,
@@ -827,7 +827,7 @@
     },
     {
      "entry_date": "2026-10-22",
-     "pnl_pct": -0.149829,
+     "pnl_pct": -0.138375,
      "shares": 48.6431,
      "ticker": "MU",
      "value": 0.0,
@@ -835,7 +835,7 @@
     },
     {
      "entry_date": "2026-11-05",
-     "pnl_pct": 0.446903,
+     "pnl_pct": 0.446554,
      "shares": 101.3468,
      "ticker": "PANW",
      "value": 0.0,
@@ -843,7 +843,7 @@
     },
     {
      "entry_date": "2026-11-19",
-     "pnl_pct": 0.258665,
+     "pnl_pct": 0.258362,
      "shares": 78.5096,
      "ticker": "PANW",
      "value": 0.0,
@@ -851,14 +851,14 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.024245,
+     "pnl_pct": -0.02448,
      "shares": 84.319,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 238328.53,
+   "cash": 238328.55,
    "trades_today": []
   },
   "momAB-S2": {
@@ -866,12 +866,12 @@
    "live_since": "2026-08-02",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 196878.83,
-   "total_return": 18.687883,
+   "value": 196878.85,
+   "total_return": 18.687885,
    "positions": [
     {
      "entry_date": "2026-08-26",
-     "pnl_pct": -0.511967,
+     "pnl_pct": -0.502297,
      "shares": 338.8553,
      "ticker": "SNDK",
      "value": 0.0,
@@ -879,7 +879,7 @@
     },
     {
      "entry_date": "2026-09-10",
-     "pnl_pct": -0.567679,
+     "pnl_pct": -0.559113,
      "shares": 307.6051,
      "ticker": "SNDK",
      "value": 0.0,
@@ -887,15 +887,15 @@
     },
     {
      "entry_date": "2026-09-24",
-     "pnl_pct": -0.582725,
-     "shares": 328.5502,
+     "pnl_pct": -0.574457,
+     "shares": 328.5503,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-10-08",
-     "pnl_pct": -0.301058,
+     "pnl_pct": -0.295621,
      "shares": 109.2327,
      "ticker": "AMD",
      "value": 0.0,
@@ -903,15 +903,15 @@
     },
     {
      "entry_date": "2026-10-22",
-     "pnl_pct": 0.039208,
-     "shares": 225.6441,
+     "pnl_pct": 0.033878,
+     "shares": 225.6442,
      "ticker": "CRWD",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-11-05",
-     "pnl_pct": 0.13844,
+     "pnl_pct": 0.132601,
      "shares": 157.7657,
      "ticker": "CRWD",
      "value": 0.0,
@@ -919,7 +919,7 @@
     },
     {
      "entry_date": "2026-11-19",
-     "pnl_pct": 0.015646,
+     "pnl_pct": 0.010437,
      "shares": 146.7341,
      "ticker": "CRWD",
      "value": 0.0,
@@ -927,14 +927,14 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.024245,
+     "pnl_pct": -0.02448,
      "shares": 78.0886,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 196878.83,
+   "cash": 196878.85,
    "trades_today": []
   },
   "momAB-S3": {
@@ -942,20 +942,20 @@
    "live_since": "2026-08-04",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 249562.21,
-   "total_return": 23.956221,
+   "value": 249562.24,
+   "total_return": 23.956224,
    "positions": [
     {
      "entry_date": "2026-08-26",
-     "pnl_pct": -0.511967,
-     "shares": 444.5104,
+     "pnl_pct": -0.502297,
+     "shares": 444.5105,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-09-10",
-     "pnl_pct": -0.567679,
+     "pnl_pct": -0.559113,
      "shares": 403.5084,
      "ticker": "SNDK",
      "value": 0.0,
@@ -963,7 +963,7 @@
     },
     {
      "entry_date": "2026-09-24",
-     "pnl_pct": -0.582725,
+     "pnl_pct": -0.574457,
      "shares": 431.0075,
      "ticker": "SNDK",
      "value": 0.0,
@@ -971,7 +971,7 @@
     },
     {
      "entry_date": "2026-10-08",
-     "pnl_pct": -0.301058,
+     "pnl_pct": -0.295621,
      "shares": 143.2923,
      "ticker": "AMD",
      "value": 0.0,
@@ -979,7 +979,7 @@
     },
     {
      "entry_date": "2026-10-22",
-     "pnl_pct": 0.039208,
+     "pnl_pct": 0.033878,
      "shares": 296.2478,
      "ticker": "CRWD",
      "value": 0.0,
@@ -987,7 +987,7 @@
     },
     {
      "entry_date": "2026-11-05",
-     "pnl_pct": 0.13844,
+     "pnl_pct": 0.132601,
      "shares": 207.1547,
      "ticker": "CRWD",
      "value": 0.0,
@@ -995,7 +995,7 @@
     },
     {
      "entry_date": "2026-11-19",
-     "pnl_pct": 0.258665,
+     "pnl_pct": 0.258362,
      "shares": 129.0935,
      "ticker": "PANW",
      "value": 0.0,
@@ -1003,14 +1003,14 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.024245,
+     "pnl_pct": -0.02448,
      "shares": 102.6077,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 249562.21,
+   "cash": 249562.24,
    "trades_today": []
   },
   "momAB-S4": {
@@ -1018,36 +1018,36 @@
    "live_since": "2026-08-04",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 158977.01,
-   "total_return": 14.897701,
+   "value": 158977.04,
+   "total_return": 14.897704,
    "positions": [
     {
      "entry_date": "2026-08-26",
-     "pnl_pct": -0.511967,
-     "shares": 262.2635,
+     "pnl_pct": -0.502297,
+     "shares": 262.2636,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-09-10",
-     "pnl_pct": -0.567679,
-     "shares": 217.8488,
+     "pnl_pct": -0.559113,
+     "shares": 217.8489,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-09-24",
-     "pnl_pct": -0.582725,
-     "shares": 256.0086,
+     "pnl_pct": -0.574457,
+     "shares": 256.0087,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-10-08",
-     "pnl_pct": -0.296921,
+     "pnl_pct": -0.287449,
      "shares": 50.7538,
      "ticker": "MU",
      "value": 0.0,
@@ -1055,7 +1055,7 @@
     },
     {
      "entry_date": "2026-10-22",
-     "pnl_pct": 0.039208,
+     "pnl_pct": 0.033878,
      "shares": 175.3616,
      "ticker": "CRWD",
      "value": 0.0,
@@ -1063,7 +1063,7 @@
     },
     {
      "entry_date": "2026-11-05",
-     "pnl_pct": 0.13844,
+     "pnl_pct": 0.132601,
      "shares": 130.5488,
      "ticker": "CRWD",
      "value": 0.0,
@@ -1071,7 +1071,7 @@
     },
     {
      "entry_date": "2026-11-19",
-     "pnl_pct": 0.015646,
+     "pnl_pct": 0.010437,
      "shares": 115.9431,
      "ticker": "CRWD",
      "value": 0.0,
@@ -1079,14 +1079,14 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.024245,
+     "pnl_pct": -0.02448,
      "shares": 61.2276,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 158977.01,
+   "cash": 158977.04,
    "trades_today": []
   },
   "momAB-safe": {
@@ -1094,36 +1094,36 @@
    "live_since": "2026-09-04",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 169359.67,
-   "total_return": 15.935967,
+   "value": 169359.72,
+   "total_return": 15.935972,
    "positions": [
     {
      "entry_date": "2026-08-26",
-     "pnl_pct": -0.511967,
-     "shares": 262.2635,
+     "pnl_pct": -0.502297,
+     "shares": 262.2636,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-09-10",
-     "pnl_pct": -0.567679,
-     "shares": 217.8488,
+     "pnl_pct": -0.559113,
+     "shares": 217.8489,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-09-24",
-     "pnl_pct": -0.582725,
-     "shares": 256.0086,
+     "pnl_pct": -0.574457,
+     "shares": 256.0087,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
     },
     {
      "entry_date": "2026-10-08",
-     "pnl_pct": -0.296921,
+     "pnl_pct": -0.287449,
      "shares": 50.7538,
      "ticker": "MU",
      "value": 0.0,
@@ -1131,7 +1131,7 @@
     },
     {
      "entry_date": "2026-10-22",
-     "pnl_pct": 0.039208,
+     "pnl_pct": 0.033878,
      "shares": 175.3616,
      "ticker": "CRWD",
      "value": 0.0,
@@ -1139,7 +1139,7 @@
     },
     {
      "entry_date": "2026-11-05",
-     "pnl_pct": 0.13844,
+     "pnl_pct": 0.132601,
      "shares": 130.5488,
      "ticker": "CRWD",
      "value": 0.0,
@@ -1147,7 +1147,7 @@
     },
     {
      "entry_date": "2026-11-19",
-     "pnl_pct": 0.015646,
+     "pnl_pct": 0.010437,
      "shares": 115.9431,
      "ticker": "CRWD",
      "value": 0.0,
@@ -1155,14 +1155,14 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.024245,
+     "pnl_pct": -0.02448,
      "shares": 61.2276,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 169359.67,
+   "cash": 169359.72,
    "trades_today": []
   },
   "momAB-good": {
@@ -1170,12 +1170,12 @@
    "live_since": "2026-09-04",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 77281.76,
-   "total_return": 6.728176,
+   "value": 77281.74,
+   "total_return": 6.728174,
    "positions": [
     {
      "entry_date": "2026-08-26",
-     "pnl_pct": -0.17658,
+     "pnl_pct": -0.17393,
      "shares": 34.1729,
      "ticker": "GOOGL",
      "value": 0.0,
@@ -1183,7 +1183,7 @@
     },
     {
      "entry_date": "2026-09-10",
-     "pnl_pct": 0.0735,
+     "pnl_pct": 0.077899,
      "shares": 35.3504,
      "ticker": "AAPL",
      "value": 0.0,
@@ -1191,7 +1191,7 @@
     },
     {
      "entry_date": "2026-09-24",
-     "pnl_pct": -0.411511,
+     "pnl_pct": -0.408527,
      "shares": 52.0749,
      "ticker": "NVDA",
      "value": 0.0,
@@ -1199,7 +1199,7 @@
     },
     {
      "entry_date": "2026-10-08",
-     "pnl_pct": 0.029825,
+     "pnl_pct": 0.034045,
      "shares": 35.2934,
      "ticker": "AAPL",
      "value": 0.0,
@@ -1207,7 +1207,7 @@
     },
     {
      "entry_date": "2026-10-22",
-     "pnl_pct": 0.006757,
+     "pnl_pct": 0.010883,
      "shares": 32.0878,
      "ticker": "AAPL",
      "value": 0.0,
@@ -1215,7 +1215,7 @@
     },
     {
      "entry_date": "2026-11-05",
-     "pnl_pct": 0.018604,
+     "pnl_pct": 0.022778,
      "shares": 33.1437,
      "ticker": "AAPL",
      "value": 0.0,
@@ -1223,7 +1223,7 @@
     },
     {
      "entry_date": "2026-11-19",
-     "pnl_pct": 0.003141,
+     "pnl_pct": 0.007252,
      "shares": 32.1352,
      "ticker": "AAPL",
      "value": 0.0,
@@ -1231,14 +1231,14 @@
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": 0.012828,
+     "pnl_pct": 0.016979,
      "shares": 32.2239,
      "ticker": "AAPL",
      "value": 0.0,
      "weight": 0.0
     }
    ],
-   "cash": 77281.76,
+   "cash": 77281.74,
    "trades_today": []
   },
   "CrCon": {
@@ -1246,138 +1246,138 @@
    "live_since": "2026-08-06",
    "start": "2026-08-06",
    "as_of": "2026-12-09",
-   "value": 9194.02,
-   "total_return": -0.080598,
+   "value": 9244.18,
+   "total_return": -0.075582,
    "positions": [
     {
      "entry_date": "2026-08-06",
      "entry_price": 311.9038,
-     "pnl_pct": 0.124866,
+     "pnl_pct": 0.129419,
      "shares": 2.6678,
      "target_weight": 0.0833,
      "ticker": "AAPL",
-     "value": 935.98,
-     "weight": 0.1018
+     "value": 939.77,
+     "weight": 0.1017
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 357.2446,
-     "pnl_pct": -0.211759,
+     "pnl_pct": -0.209113,
      "shares": 2.3292,
      "target_weight": 0.0833,
      "ticker": "GOOGL",
-     "value": 655.88,
-     "weight": 0.0713
+     "value": 658.08,
+     "weight": 0.0712
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 272.26,
-     "pnl_pct": -0.051385,
+     "pnl_pct": -0.054029,
      "shares": 3.0562,
      "target_weight": 0.0833,
      "ticker": "AMZN",
-     "value": 789.33,
-     "weight": 0.0859
+     "value": 787.13,
+     "weight": 0.0851
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 218.3962,
-     "pnl_pct": -0.395021,
+     "pnl_pct": -0.391839,
      "shares": 3.81,
      "target_weight": 0.0833,
      "ticker": "NVDA",
-     "value": 503.39,
-     "weight": 0.0548
+     "value": 506.04,
+     "weight": 0.0547
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 114.92,
-     "pnl_pct": 0.199922,
+     "pnl_pct": 0.200661,
      "shares": 7.2405,
      "target_weight": 0.0833,
      "ticker": "SPCX",
-     "value": 998.43,
-     "weight": 0.1086
+     "value": 999.05,
+     "weight": 0.1081
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 319.53,
-     "pnl_pct": 0.109896,
+     "pnl_pct": 0.092292,
      "shares": 2.6041,
      "target_weight": 0.0833,
      "ticker": "TSLA",
-     "value": 923.53,
-     "weight": 0.1004
+     "value": 908.88,
+     "weight": 0.0983
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 489.28,
-     "pnl_pct": -0.11239,
+     "pnl_pct": -0.105114,
      "shares": 1.5306,
      "target_weight": 0.075,
      "ticker": "AMD",
-     "value": 664.71,
-     "weight": 0.0723
+     "value": 670.16,
+     "weight": 0.0725
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 417.0811,
-     "pnl_pct": -0.190014,
+     "pnl_pct": -0.181382,
      "shares": 1.7955,
      "target_weight": 0.075,
      "ticker": "TSM",
-     "value": 606.58,
-     "weight": 0.066
+     "value": 613.04,
+     "weight": 0.0663
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 419.8056,
-     "pnl_pct": -0.253833,
+     "pnl_pct": -0.246389,
      "shares": 1.7839,
      "target_weight": 0.075,
      "ticker": "AVGO",
-     "value": 558.79,
-     "weight": 0.0608
+     "value": 564.36,
+     "weight": 0.0611
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 881.3312,
-     "pnl_pct": -0.172207,
+     "pnl_pct": -0.161405,
      "shares": 0.8497,
      "target_weight": 0.075,
      "ticker": "MU",
-     "value": 619.91,
-     "weight": 0.0674
+     "value": 628.0,
+     "weight": 0.0679
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 155.92,
-     "pnl_pct": 0.196511,
+     "pnl_pct": 0.208376,
      "shares": 4.2693,
      "target_weight": 0.0667,
      "ticker": "PLTR",
-     "value": 796.48,
-     "weight": 0.0866
+     "value": 804.38,
+     "weight": 0.087
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 90.71,
-     "pnl_pct": -0.209018,
+     "pnl_pct": -0.180355,
      "shares": 7.3384,
      "target_weight": 0.0667,
      "ticker": "HOOD",
-     "value": 526.53,
-     "weight": 0.0573
+     "value": 545.61,
+     "weight": 0.059
     },
     {
      "entry_date": "2026-08-06",
      "entry_price": 260.302,
-     "pnl_pct": -0.076889,
+     "pnl_pct": -0.069081,
      "shares": 2.5573,
      "target_weight": 0.0667,
      "ticker": "CEG",
-     "value": 614.48,
-     "weight": 0.0668
+     "value": 619.68,
+     "weight": 0.067
     }
    ],
    "cash": 0.0,
@@ -1388,91 +1388,91 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 8787.35,
-   "total_return": -0.121265,
+   "value": 8791.7,
+   "total_return": -0.12083,
    "positions": [
     {
      "shares": 2.064,
      "ticker": "MSFT",
-     "value": 946.86,
-     "weight": 0.1078
+     "value": 945.09,
+     "weight": 0.1075
     },
     {
      "shares": 3.6127,
      "ticker": "AMZN",
-     "value": 933.01,
-     "weight": 0.1062
+     "value": 930.44,
+     "weight": 0.1058
     },
     {
      "shares": 5.9879,
      "ticker": "NVDA",
-     "value": 791.03,
-     "weight": 0.09
+     "value": 795.31,
+     "weight": 0.0905
     },
     {
      "shares": 2.2441,
      "ticker": "AAPL",
-     "value": 787.38,
-     "weight": 0.0896
+     "value": 790.55,
+     "weight": 0.0899
     },
     {
      "shares": 1.6673,
      "ticker": "PANW",
-     "value": 762.34,
-     "weight": 0.0868
+     "value": 760.09,
+     "weight": 0.0865
     },
     {
      "shares": 2.683,
      "ticker": "GOOGL",
-     "value": 755.4,
-     "weight": 0.086
+     "value": 758.05,
+     "weight": 0.0862
     },
     {
      "shares": 1.2193,
      "ticker": "AMGN",
-     "value": 587.11,
+     "value": 587.59,
      "weight": 0.0668
     },
     {
      "shares": 1.8187,
      "ticker": "AVGO",
-     "value": 569.75,
-     "weight": 0.0648
+     "value": 575.37,
+     "weight": 0.0654
     },
     {
      "shares": 1.9084,
      "ticker": "CRWD",
-     "value": 473.25,
-     "weight": 0.0539
+     "value": 470.18,
+     "weight": 0.0535
     },
     {
      "shares": 0.4344,
      "ticker": "COST",
-     "value": 469.47,
+     "value": 469.68,
      "weight": 0.0534
     },
     {
      "shares": 2.6679,
      "ticker": "GILD",
-     "value": 457.71,
+     "value": 457.74,
      "weight": 0.0521
-    },
-    {
-     "shares": 8.406,
-     "ticker": "CSX",
-     "value": 421.9,
-     "weight": 0.048
     },
     {
      "shares": 0.6489,
      "ticker": "META",
-     "value": 420.43,
-     "weight": 0.0478
+     "value": 422.53,
+     "weight": 0.0481
+    },
+    {
+     "shares": 8.406,
+     "ticker": "CSX",
+     "value": 417.78,
+     "weight": 0.0475
     },
     {
      "shares": 0.63,
      "ticker": "VRTX",
-     "value": 341.27,
+     "value": 340.86,
      "weight": 0.0388
     }
    ],
@@ -1484,83 +1484,83 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 9051.99,
-   "total_return": -0.094801,
+   "value": 9065.62,
+   "total_return": -0.093438,
    "positions": [
     {
      "shares": 3.8545,
      "ticker": "AAPL",
-     "value": 1352.37,
-     "weight": 0.1494
-    },
-    {
-     "shares": 1.5889,
-     "ticker": "PANW",
-     "value": 726.48,
-     "weight": 0.0803
+     "value": 1357.81,
+     "weight": 0.1498
     },
     {
      "shares": 0.6703,
      "ticker": "COST",
-     "value": 724.42,
-     "weight": 0.08
+     "value": 724.75,
+     "weight": 0.0799
     },
     {
-     "shares": 2.7505,
-     "ticker": "AMZN",
-     "value": 710.34,
-     "weight": 0.0785
+     "shares": 1.5889,
+     "ticker": "PANW",
+     "value": 724.33,
+     "weight": 0.0799
     },
     {
      "shares": 5.669,
      "ticker": "WMT",
-     "value": 708.87,
-     "weight": 0.0783
+     "value": 715.54,
+     "weight": 0.0789
+    },
+    {
+     "shares": 2.7505,
+     "ticker": "AMZN",
+     "value": 708.38,
+     "weight": 0.0781
     },
     {
      "shares": 1.5184,
      "ticker": "MSFT",
-     "value": 696.57,
-     "weight": 0.077
+     "value": 695.27,
+     "weight": 0.0767
     },
     {
      "shares": 1.3538,
      "ticker": "AMGN",
-     "value": 651.86,
+     "value": 652.4,
      "weight": 0.072
     },
     {
      "shares": 0.8356,
      "ticker": "META",
-     "value": 541.43,
-     "weight": 0.0598
+     "value": 544.13,
+     "weight": 0.06
     },
     {
      "shares": 3.1054,
      "ticker": "GILD",
-     "value": 532.76,
-     "weight": 0.0589
+     "value": 532.79,
+     "weight": 0.0588
     },
     {
      "shares": 1.8064,
      "ticker": "GOOGL",
-     "value": 508.58,
-     "weight": 0.0562
+     "value": 510.37,
+     "weight": 0.0563
     },
     {
      "shares": 1.4443,
      "ticker": "ADP",
-     "value": 464.42,
+     "value": 464.89,
      "weight": 0.0513
     },
     {
      "shares": 0.8642,
      "ticker": "LIN",
-     "value": 448.26,
-     "weight": 0.0495
+     "value": 449.32,
+     "weight": 0.0496
     }
    ],
-   "cash": 985.63,
+   "cash": 985.64,
    "trades_today": []
   },
   "AI Claude 3": {
@@ -1568,89 +1568,89 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 9158.7,
-   "total_return": -0.08413,
+   "value": 9171.34,
+   "total_return": -0.082866,
    "positions": [
     {
      "shares": 2.5418,
      "ticker": "MSFT",
-     "value": 1166.07,
-     "weight": 0.1273
+     "value": 1163.88,
+     "weight": 0.1269
     },
     {
      "shares": 3.9465,
      "ticker": "GOOGL",
-     "value": 1111.15,
-     "weight": 0.1213
+     "value": 1115.05,
+     "weight": 0.1216
     },
     {
      "shares": 4.0053,
      "ticker": "AMZN",
-     "value": 1034.41,
-     "weight": 0.1129
+     "value": 1031.57,
+     "weight": 0.1125
     },
     {
      "shares": 1.3111,
      "ticker": "META",
-     "value": 849.54,
-     "weight": 0.0928
+     "value": 853.77,
+     "weight": 0.0931
     },
     {
      "shares": 2.2708,
      "ticker": "AAPL",
-     "value": 796.74,
-     "weight": 0.087
+     "value": 799.94,
+     "weight": 0.0872
     },
     {
      "shares": 4.1229,
      "ticker": "GILD",
-     "value": 707.33,
-     "weight": 0.0772
+     "value": 707.37,
+     "weight": 0.0771
     },
     {
      "shares": 5.2679,
      "ticker": "NVDA",
-     "value": 695.92,
-     "weight": 0.076
+     "value": 699.68,
+     "weight": 0.0763
     },
     {
      "shares": 1.1772,
      "ticker": "VRTX",
-     "value": 637.75,
-     "weight": 0.0696
+     "value": 636.97,
+     "weight": 0.0695
     },
     {
      "shares": 1.0648,
      "ticker": "LIN",
-     "value": 552.33,
-     "weight": 0.0603
+     "value": 553.64,
+     "weight": 0.0604
     },
     {
      "shares": 0.4476,
      "ticker": "COST",
-     "value": 483.74,
+     "value": 483.97,
      "weight": 0.0528
     },
     {
      "shares": 1.3714,
      "ticker": "AVGO",
-     "value": 429.64,
-     "weight": 0.0469
+     "value": 433.87,
+     "weight": 0.0473
     },
     {
      "shares": 0.2772,
      "ticker": "ASML",
-     "value": 362.49,
+     "value": 362.93,
      "weight": 0.0396
     },
     {
      "shares": 1.4304,
      "ticker": "ADBE",
-     "value": 300.59,
-     "weight": 0.0328
+     "value": 297.67,
+     "weight": 0.0325
     }
    ],
-   "cash": 31.0,
+   "cash": 31.03,
    "trades_today": []
   },
   "AI Claude 4": {
@@ -1658,95 +1658,95 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 10046.05,
-   "total_return": 0.004605,
+   "value": 10060.1,
+   "total_return": 0.00601,
    "positions": [
     {
      "shares": 3.1668,
      "ticker": "AAPL",
-     "value": 1111.1,
-     "weight": 0.1106
+     "value": 1115.57,
+     "weight": 0.1109
     },
     {
      "shares": 1.927,
      "ticker": "AMGN",
-     "value": 927.9,
-     "weight": 0.0924
+     "value": 928.67,
+     "weight": 0.0923
     },
     {
      "shares": 16.6004,
      "ticker": "CSX",
-     "value": 833.17,
-     "weight": 0.0829
+     "value": 825.04,
+     "weight": 0.082
     },
     {
      "shares": 1.2505,
      "ticker": "LIN",
-     "value": 648.68,
+     "value": 650.22,
      "weight": 0.0646
     },
     {
      "shares": 1.1379,
      "ticker": "VRTX",
-     "value": 616.43,
-     "weight": 0.0614
+     "value": 615.68,
+     "weight": 0.0612
     },
     {
      "shares": 0.5369,
      "ticker": "COST",
-     "value": 580.26,
-     "weight": 0.0578
+     "value": 580.53,
+     "weight": 0.0577
     },
     {
      "shares": 3.2645,
      "ticker": "GILD",
-     "value": 560.05,
+     "value": 560.09,
      "weight": 0.0557
     },
     {
      "shares": 1.1611,
      "ticker": "MSFT",
-     "value": 532.64,
-     "weight": 0.053
+     "value": 531.64,
+     "weight": 0.0528
     },
     {
      "shares": 4.7202,
      "ticker": "SBUX",
-     "value": 504.35,
-     "weight": 0.0502
+     "value": 510.15,
+     "weight": 0.0507
     },
     {
      "shares": 3.9623,
      "ticker": "WMT",
-     "value": 495.47,
-     "weight": 0.0493
+     "value": 500.13,
+     "weight": 0.0497
     },
     {
      "shares": 3.5883,
      "ticker": "PEP",
-     "value": 485.89,
-     "weight": 0.0484
+     "value": 489.66,
+     "weight": 0.0487
     },
     {
      "shares": 1.784,
      "ticker": "AMZN",
-     "value": 460.74,
-     "weight": 0.0459
+     "value": 459.48,
+     "weight": 0.0457
     },
     {
      "shares": 2.0081,
      "ticker": "CTAS",
-     "value": 446.39,
-     "weight": 0.0444
+     "value": 449.85,
+     "weight": 0.0447
     },
     {
      "shares": 1.3244,
      "ticker": "ADP",
-     "value": 425.88,
+     "value": 426.32,
      "weight": 0.0424
     }
    ],
-   "cash": 1417.1,
+   "cash": 1417.07,
    "trades_today": []
   },
   "AI Claude 5": {
@@ -1754,77 +1754,77 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 8993.39,
-   "total_return": -0.100661,
+   "value": 9006.26,
+   "total_return": -0.099374,
    "positions": [
     {
      "shares": 2.7231,
      "ticker": "MSFT",
-     "value": 1249.23,
-     "weight": 0.1389
+     "value": 1246.89,
+     "weight": 0.1384
     },
     {
      "shares": 4.2882,
      "ticker": "GOOGL",
-     "value": 1207.35,
-     "weight": 0.1342
+     "value": 1211.59,
+     "weight": 0.1345
     },
     {
      "shares": 3.6862,
      "ticker": "AMZN",
-     "value": 951.99,
-     "weight": 0.1059
+     "value": 949.37,
+     "weight": 0.1054
     },
     {
      "shares": 4.5412,
      "ticker": "GILD",
-     "value": 779.08,
-     "weight": 0.0866
+     "value": 779.13,
+     "weight": 0.0865
     },
     {
      "shares": 1.1758,
      "ticker": "META",
-     "value": 761.85,
-     "weight": 0.0847
+     "value": 765.65,
+     "weight": 0.085
     },
     {
      "shares": 1.3634,
      "ticker": "VRTX",
-     "value": 738.59,
-     "weight": 0.0821
+     "value": 737.7,
+     "weight": 0.0819
     },
     {
      "shares": 5.4804,
      "ticker": "NVDA",
-     "value": 723.98,
-     "weight": 0.0805
+     "value": 727.9,
+     "weight": 0.0808
     },
     {
      "shares": 1.4885,
      "ticker": "AMGN",
-     "value": 716.74,
-     "weight": 0.0797
+     "value": 717.34,
+     "weight": 0.0796
     },
     {
      "shares": 2.1384,
      "ticker": "AVGO",
-     "value": 669.92,
-     "weight": 0.0745
+     "value": 676.53,
+     "weight": 0.0751
     },
     {
      "shares": 2.2058,
      "ticker": "CEG",
-     "value": 530.04,
-     "weight": 0.0589
+     "value": 534.52,
+     "weight": 0.0593
     },
     {
      "shares": 2.4299,
      "ticker": "ADBE",
-     "value": 510.61,
-     "weight": 0.0568
+     "value": 505.66,
+     "weight": 0.0561
     }
    ],
-   "cash": 154.01,
+   "cash": 153.98,
    "trades_today": []
   },
   "AI Claude 6": {
@@ -1832,89 +1832,89 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 9275.69,
-   "total_return": -0.072431,
+   "value": 9295.25,
+   "total_return": -0.070475,
    "positions": [
     {
      "shares": 3.7761,
      "ticker": "AAPL",
-     "value": 1324.89,
-     "weight": 0.1428
-    },
-    {
-     "shares": 3.2424,
-     "ticker": "AMZN",
-     "value": 837.38,
-     "weight": 0.0903
+     "value": 1330.22,
+     "weight": 0.1431
     },
     {
      "shares": 1.7385,
      "ticker": "AMGN",
-     "value": 837.13,
-     "weight": 0.0902
+     "value": 837.82,
+     "weight": 0.0901
+    },
+    {
+     "shares": 3.2424,
+     "ticker": "AMZN",
+     "value": 835.08,
+     "weight": 0.0898
     },
     {
      "shares": 0.5589,
      "ticker": "COST",
-     "value": 604.01,
-     "weight": 0.0651
+     "value": 604.29,
+     "weight": 0.065
     },
     {
      "shares": 1.7785,
      "ticker": "ADP",
-     "value": 571.9,
-     "weight": 0.0617
-    },
-    {
-     "shares": 1.0642,
-     "ticker": "LIN",
-     "value": 552.01,
-     "weight": 0.0595
+     "value": 572.49,
+     "weight": 0.0616
     },
     {
      "shares": 2.4789,
      "ticker": "CTAS",
-     "value": 551.06,
-     "weight": 0.0594
+     "value": 555.32,
+     "weight": 0.0597
     },
     {
-     "shares": 3.1868,
-     "ticker": "GILD",
-     "value": 546.72,
-     "weight": 0.0589
+     "shares": 1.0642,
+     "ticker": "LIN",
+     "value": 553.32,
+     "weight": 0.0595
     },
     {
      "shares": 4.3631,
      "ticker": "WMT",
-     "value": 545.58,
+     "value": 550.72,
+     "weight": 0.0592
+    },
+    {
+     "shares": 3.1868,
+     "ticker": "GILD",
+     "value": 546.75,
      "weight": 0.0588
     },
     {
      "shares": 1.0828,
      "ticker": "MAR",
-     "value": 462.25,
-     "weight": 0.0498
+     "value": 461.62,
+     "weight": 0.0497
     },
     {
      "shares": 4.2298,
      "ticker": "SBUX",
-     "value": 451.96,
-     "weight": 0.0487
+     "value": 457.16,
+     "weight": 0.0492
     },
     {
      "shares": 1.5105,
      "ticker": "CRWD",
-     "value": 374.58,
-     "weight": 0.0404
+     "value": 372.15,
+     "weight": 0.04
     },
     {
      "shares": 1.8467,
      "ticker": "ABNB",
-     "value": 348.02,
-     "weight": 0.0375
+     "value": 350.1,
+     "weight": 0.0377
     }
    ],
-   "cash": 1268.2,
+   "cash": 1268.21,
    "trades_today": []
   },
   "AI Claude 7": {
@@ -1922,77 +1922,77 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 9531.52,
-   "total_return": -0.046848,
+   "value": 9551.26,
+   "total_return": -0.044874,
    "positions": [
     {
      "shares": 2.777,
      "ticker": "MSFT",
-     "value": 1273.96,
-     "weight": 0.1337
+     "value": 1271.58,
+     "weight": 0.1331
     },
     {
      "shares": 1.8504,
      "ticker": "META",
-     "value": 1198.98,
-     "weight": 0.1258
+     "value": 1204.96,
+     "weight": 0.1262
     },
     {
      "shares": 2.1824,
      "ticker": "AMGN",
-     "value": 1050.86,
-     "weight": 0.1103
+     "value": 1051.73,
+     "weight": 0.1101
     },
     {
      "shares": 5.2904,
      "ticker": "GILD",
-     "value": 907.62,
-     "weight": 0.0952
+     "value": 907.68,
+     "weight": 0.095
     },
     {
      "shares": 2.801,
      "ticker": "GOOGL",
-     "value": 788.62,
-     "weight": 0.0827
+     "value": 791.4,
+     "weight": 0.0829
     },
     {
      "shares": 5.531,
      "ticker": "NVDA",
-     "value": 730.67,
-     "weight": 0.0767
+     "value": 734.62,
+     "weight": 0.0769
     },
     {
      "shares": 2.2064,
      "ticker": "ADP",
-     "value": 709.48,
+     "value": 710.21,
      "weight": 0.0744
     },
     {
      "shares": 1.1452,
      "ticker": "VRTX",
-     "value": 620.41,
-     "weight": 0.0651
+     "value": 619.65,
+     "weight": 0.0649
     },
     {
      "shares": 1.6602,
      "ticker": "AVGO",
-     "value": 520.11,
-     "weight": 0.0546
+     "value": 525.24,
+     "weight": 0.055
     },
     {
      "shares": 3.7084,
      "ticker": "PEP",
-     "value": 502.16,
-     "weight": 0.0527
+     "value": 506.05,
+     "weight": 0.053
     },
     {
      "shares": 1.2016,
      "ticker": "INTU",
-     "value": 342.3,
-     "weight": 0.0359
+     "value": 341.8,
+     "weight": 0.0358
     }
    ],
-   "cash": 886.35,
+   "cash": 886.34,
    "trades_today": []
   },
   "AI Claude 8": {
@@ -2000,32 +2000,32 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 8159.19,
-   "total_return": -0.184081,
+   "value": 8179.42,
+   "total_return": -0.182058,
    "positions": [
     {
      "shares": 1.6088,
      "ticker": "COST",
-     "value": 1738.71,
-     "weight": 0.2131
+     "value": 1739.51,
+     "weight": 0.2127
     },
     {
      "shares": 10.0339,
      "ticker": "WMT",
-     "value": 1254.68,
-     "weight": 0.1538
+     "value": 1266.48,
+     "weight": 0.1548
     },
     {
      "shares": 6.5939,
      "ticker": "GILD",
-     "value": 1131.24,
-     "weight": 0.1386
+     "value": 1131.31,
+     "weight": 0.1383
     },
     {
      "shares": 4.3964,
      "ticker": "CTAS",
-     "value": 977.33,
-     "weight": 0.1198
+     "value": 984.89,
+     "weight": 0.1204
     }
    ],
    "cash": 3057.23,
@@ -2036,68 +2036,68 @@
    "live_since": "2026-08-08",
    "start": "2026-08-08",
    "as_of": "2026-12-09",
-   "value": 8104.46,
-   "total_return": -0.189554,
+   "value": 8164.17,
+   "total_return": -0.183583,
    "positions": [
     {
      "shares": 2.3232,
      "ticker": "MU",
-     "value": 1694.25,
-     "weight": 0.2091
+     "value": 1717.06,
+     "weight": 0.2103
     },
     {
      "shares": 2.9218,
      "ticker": "AAPL",
-     "value": 1025.15,
-     "weight": 0.1265
+     "value": 1029.27,
+     "weight": 0.1261
     },
     {
      "shares": 2.182,
      "ticker": "MSFT",
-     "value": 1000.97,
-     "weight": 0.1235
+     "value": 999.1,
+     "weight": 0.1224
     },
     {
      "shares": 3.3612,
      "ticker": "GOOGL",
-     "value": 946.35,
-     "weight": 0.1168
+     "value": 949.67,
+     "weight": 0.1163
     },
     {
      "shares": 3.2364,
      "ticker": "AMZN",
-     "value": 835.82,
-     "weight": 0.1031
+     "value": 833.53,
+     "weight": 0.1021
     },
     {
      "shares": 5.9919,
      "ticker": "NVDA",
-     "value": 791.56,
-     "weight": 0.0977
+     "value": 795.84,
+     "weight": 0.0975
     },
     {
      "shares": 1.6602,
      "ticker": "AVGO",
-     "value": 520.11,
-     "weight": 0.0642
+     "value": 525.24,
+     "weight": 0.0643
     },
     {
      "shares": 4.0951,
      "ticker": "CSCO",
-     "value": 488.96,
-     "weight": 0.0603
+     "value": 493.75,
+     "weight": 0.0605
     },
     {
      "shares": 4.5237,
      "ticker": "SNDK",
-     "value": 413.87,
-     "weight": 0.0511
+     "value": 422.61,
+     "weight": 0.0518
     },
     {
      "shares": 7.178,
      "ticker": "INTC",
-     "value": 402.41,
-     "weight": 0.0497
+     "value": 413.09,
+     "weight": 0.0506
     }
    ],
    "cash": -14.99,
@@ -2108,91 +2108,91 @@
    "live_since": "2026-07-19",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 42034.75,
-   "total_return": 3.204263,
+   "value": 42342.8,
+   "total_return": 3.235074,
    "positions": [
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": 0.175963,
+     "pnl_pct": 0.174213,
      "shares": 56.6945,
      "ticker": "COIN",
-     "value": 6097.5,
-     "weight": 0.1451
+     "value": 6088.43,
+     "weight": 0.1438
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": 0.1452,
+     "pnl_pct": 0.144923,
      "shares": 13.16,
      "ticker": "PANW",
-     "value": 6000.7,
-     "weight": 0.1428
+     "value": 5999.25,
+     "weight": 0.1417
     },
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": 0.081762,
+     "pnl_pct": 0.076214,
      "shares": 21.9262,
      "ticker": "CRWD",
-     "value": 5429.82,
-     "weight": 0.1292
+     "value": 5401.97,
+     "weight": 0.1276
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": 0.1261,
+     "pnl_pct": 0.120325,
      "shares": 21.5913,
      "ticker": "CRWD",
-     "value": 5346.88,
-     "weight": 0.1272
+     "value": 5319.46,
+     "weight": 0.1256
     },
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
-     "shares": 27.8422,
-     "ticker": "LRCX",
-     "value": 5256.5,
+     "shares": 11.6152,
+     "ticker": "PANW",
+     "value": 5295.02,
      "weight": 0.1251
     },
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.168643,
+     "pnl_pct": 0.20568,
      "shares": 16.6702,
      "ticker": "WDC",
-     "value": 5096.1,
-     "weight": 0.1212
+     "value": 5257.6,
+     "weight": 0.1242
     },
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": 0.10862,
+     "pnl_pct": 0.137159,
      "shares": 8.4249,
      "ticker": "STX",
-     "value": 4421.71,
-     "weight": 0.1052
+     "value": 4535.54,
+     "weight": 0.1071
     },
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": -0.258809,
+     "pnl_pct": -0.253043,
      "shares": 7.8859,
      "ticker": "AMD",
-     "value": 3426.2,
+     "value": 3452.85,
      "weight": 0.0815
     }
    ],
-   "cash": 959.34,
+   "cash": 992.68,
    "trades_today": [
     {
      "date": "2026-12-09",
      "side": "SELL",
      "ticker": "COHR",
      "shares": 26.1883,
-     "price": 238.01,
-     "cost": 9.35
+     "price": 240.76,
+     "cost": 9.46
     },
     {
      "date": "2026-12-09",
      "side": "BUY",
-     "ticker": "LRCX",
-     "shares": 27.8422,
-     "price": 188.8,
-     "cost": 7.88
+     "ticker": "PANW",
+     "shares": 11.6152,
+     "price": 455.87,
+     "cost": 7.94
     }
    ]
   },
@@ -2201,91 +2201,91 @@
    "live_since": "2026-07-20",
    "start": "2020-01-02",
    "as_of": "2026-12-09",
-   "value": 60711.0,
-   "total_return": 5.072239,
+   "value": 60888.99,
+   "total_return": 5.090041,
    "positions": [
     {
      "entry_date": "2026-11-12",
-     "pnl_pct": 0.411074,
+     "pnl_pct": 0.410733,
      "shares": 23.1436,
      "ticker": "PANW",
-     "value": 10553.0,
-     "weight": 0.1738
+     "value": 10550.45,
+     "weight": 0.1733
     },
     {
      "entry_date": "2026-11-20",
-     "pnl_pct": 0.326159,
+     "pnl_pct": 0.325839,
      "shares": 19.0792,
      "ticker": "PANW",
-     "value": 8699.72,
-     "weight": 0.1433
+     "value": 8697.62,
+     "weight": 0.1428
     },
     {
      "entry_date": "2026-11-09",
-     "pnl_pct": 0.081762,
+     "pnl_pct": 0.076214,
      "shares": 30.9912,
      "ticker": "CRWD",
-     "value": 7674.66,
-     "weight": 0.1264
+     "value": 7635.3,
+     "weight": 0.1254
     },
     {
      "entry_date": "2026-12-09",
      "pnl_pct": -0.001498,
      "shares": 30.4296,
      "ticker": "CRWD",
-     "value": 7535.58,
-     "weight": 0.1241
+     "value": 7496.93,
+     "weight": 0.1231
     },
     {
      "entry_date": "2026-11-17",
-     "pnl_pct": 0.022098,
+     "pnl_pct": 0.035868,
      "shares": 9.59,
      "ticker": "MU",
-     "value": 6994.68,
-     "weight": 0.1152
+     "value": 7088.92,
+     "weight": 0.1164
     },
     {
      "entry_date": "2026-11-25",
-     "pnl_pct": 0.138277,
+     "pnl_pct": 0.149996,
      "shares": 35.4113,
      "ticker": "PLTR",
-     "value": 6603.85,
-     "weight": 0.1088
+     "value": 6671.84,
+     "weight": 0.1096
     },
     {
      "entry_date": "2026-12-01",
-     "pnl_pct": -0.06444,
+     "pnl_pct": -0.057162,
      "shares": 14.6401,
      "ticker": "AMD",
-     "value": 6360.7,
-     "weight": 0.1048
+     "value": 6410.18,
+     "weight": 0.1053
     },
     {
      "entry_date": "2026-12-04",
-     "pnl_pct": -0.038393,
+     "pnl_pct": -0.030912,
      "shares": 14.4747,
      "ticker": "AMD",
-     "value": 6288.82,
-     "weight": 0.1036
+     "value": 6337.74,
+     "weight": 0.1041
     }
    ],
-   "cash": -0.01,
+   "cash": 0.01,
    "trades_today": [
     {
      "date": "2026-12-09",
      "side": "BUY",
      "ticker": "CRWD",
      "shares": 30.4296,
-     "price": 247.64,
-     "cost": 11.3
+     "price": 246.37,
+     "cost": 11.25
     },
     {
      "date": "2026-12-09",
      "side": "SELL",
      "ticker": "CRWD",
      "shares": 30.4296,
-     "price": 247.64,
-     "cost": 11.3
+     "price": 246.37,
+     "cost": 11.25
     }
    ]
   }
