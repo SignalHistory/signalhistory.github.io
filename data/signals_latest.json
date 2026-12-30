@@ -85,8 +85,8 @@
    "live_since": "2026-07-16",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 81803.0,
-   "total_return": 7.181834,
+   "value": 81803.01,
+   "total_return": 7.181835,
    "positions": [
     {
      "entry_date": "2026-12-17",
@@ -107,7 +107,7 @@
     {
      "entry_date": "2026-12-22",
      "pnl_pct": 0.055754,
-     "shares": 50.1083,
+     "shares": 50.1084,
      "ticker": "FTNT",
      "value": 10423.04,
      "weight": 0.1274
@@ -117,7 +117,7 @@
      "pnl_pct": 0.112049,
      "shares": 20.4536,
      "ticker": "PANW",
-     "value": 10384.49,
+     "value": 10384.5,
      "weight": 0.1269
     },
     {
@@ -161,8 +161,8 @@
    "live_since": "2026-07-20",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 196402.94,
-   "total_return": 18.640294,
+   "value": 196402.95,
+   "total_return": 18.640295,
    "positions": [
     {
      "entry_date": "2026-11-25",
@@ -183,7 +183,7 @@
     {
      "entry_date": "2026-12-04",
      "pnl_pct": 0.086452,
-     "shares": 58.0644,
+     "shares": 58.0645,
      "ticker": "PANW",
      "value": 14310.87,
      "weight": 0.0729
@@ -217,7 +217,7 @@
      "pnl_pct": 0.028546,
      "shares": 56.2884,
      "ticker": "PANW",
-     "value": 13873.13,
+     "value": 13873.14,
      "weight": 0.0706
     },
     {
@@ -277,7 +277,7 @@
      "pnl_pct": 0.066428,
      "shares": 61.1259,
      "ticker": "CRWD",
-     "value": 16084.07,
+     "value": 16084.06,
      "weight": 0.1253
     },
     {
@@ -305,7 +305,7 @@
      "weight": 0.1032
     }
    ],
-   "cash": 4454.57,
+   "cash": 4454.58,
    "trades_today": []
   },
   "MAG7": {
@@ -457,7 +457,7 @@
     {
      "entry_date": "2026-12-04",
      "pnl_pct": 0.086452,
-     "shares": 58.0644,
+     "shares": 58.0645,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
@@ -511,8 +511,8 @@
    "live_since": "2026-07-25",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 119857.31,
-   "total_return": 10.985731,
+   "value": 119857.26,
+   "total_return": 10.985726,
    "positions": [
     {
      "entry_date": "2026-11-25",
@@ -579,7 +579,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 119857.31,
+   "cash": 119857.26,
    "trades_today": []
   },
   "magAB_k8g_cut2": {
@@ -587,8 +587,8 @@
    "live_since": "2026-07-29",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 128763.41,
-   "total_return": 11.876341,
+   "value": 128763.37,
+   "total_return": 11.876337,
    "positions": [
     {
      "entry_date": "2026-11-25",
@@ -655,7 +655,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 128763.41,
+   "cash": 128763.37,
    "trades_today": []
   },
   "magAB_k8g_cut4": {
@@ -663,8 +663,8 @@
    "live_since": "2026-07-29",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 94098.0,
-   "total_return": 8.4098,
+   "value": 94097.98,
+   "total_return": 8.409798,
    "positions": [
     {
      "entry_date": "2026-11-25",
@@ -731,7 +731,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 94098.0,
+   "cash": 94097.98,
    "trades_today": []
   },
   "momAB-S1": {
@@ -739,8 +739,8 @@
    "live_since": "2026-08-02",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 238328.58,
-   "total_return": 22.832858,
+   "value": 238328.49,
+   "total_return": 22.832849,
    "positions": [
     {
      "entry_date": "2026-09-10",
@@ -807,7 +807,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 238328.58,
+   "cash": 238328.49,
    "trades_today": []
   },
   "momAB-S2": {
@@ -815,13 +815,13 @@
    "live_since": "2026-08-02",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 196878.86,
-   "total_return": 18.687886,
+   "value": 196878.8,
+   "total_return": 18.68788,
    "positions": [
     {
      "entry_date": "2026-09-10",
      "pnl_pct": -0.591677,
-     "shares": 307.6052,
+     "shares": 307.6051,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
@@ -829,7 +829,7 @@
     {
      "entry_date": "2026-09-24",
      "pnl_pct": -0.605888,
-     "shares": 328.5503,
+     "shares": 328.5502,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
@@ -861,7 +861,7 @@
     {
      "entry_date": "2026-11-19",
      "pnl_pct": 0.079175,
-     "shares": 146.7342,
+     "shares": 146.7341,
      "ticker": "CRWD",
      "value": 0.0,
      "weight": 0.0
@@ -869,7 +869,7 @@
     {
      "entry_date": "2026-12-04",
      "pnl_pct": 0.086452,
-     "shares": 77.9831,
+     "shares": 77.983,
      "ticker": "PANW",
      "value": 0.0,
      "weight": 0.0
@@ -883,7 +883,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 196878.86,
+   "cash": 196878.8,
    "trades_today": []
   },
   "momAB-S3": {
@@ -891,13 +891,13 @@
    "live_since": "2026-08-04",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 249562.25,
-   "total_return": 23.956225,
+   "value": 249562.18,
+   "total_return": 23.956218,
    "positions": [
     {
      "entry_date": "2026-09-10",
      "pnl_pct": -0.591677,
-     "shares": 403.5085,
+     "shares": 403.5084,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
@@ -905,7 +905,7 @@
     {
      "entry_date": "2026-09-24",
      "pnl_pct": -0.605888,
-     "shares": 431.0077,
+     "shares": 431.0075,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
@@ -913,7 +913,7 @@
     {
      "entry_date": "2026-10-08",
      "pnl_pct": -0.232719,
-     "shares": 143.2924,
+     "shares": 143.2923,
      "ticker": "AMD",
      "value": 0.0,
      "weight": 0.0
@@ -921,7 +921,7 @@
     {
      "entry_date": "2026-10-22",
      "pnl_pct": 0.104211,
-     "shares": 296.2479,
+     "shares": 296.2478,
      "ticker": "CRWD",
      "value": 0.0,
      "weight": 0.0
@@ -959,7 +959,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 249562.25,
+   "cash": 249562.18,
    "trades_today": []
   },
   "momAB-S4": {
@@ -967,8 +967,8 @@
    "live_since": "2026-08-04",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 158977.07,
-   "total_return": 14.897707,
+   "value": 158977.02,
+   "total_return": 14.897702,
    "positions": [
     {
      "entry_date": "2026-09-10",
@@ -981,7 +981,7 @@
     {
      "entry_date": "2026-09-24",
      "pnl_pct": -0.605888,
-     "shares": 256.0088,
+     "shares": 256.0087,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
@@ -997,7 +997,7 @@
     {
      "entry_date": "2026-10-22",
      "pnl_pct": 0.104211,
-     "shares": 175.3617,
+     "shares": 175.3616,
      "ticker": "CRWD",
      "value": 0.0,
      "weight": 0.0
@@ -1005,7 +1005,7 @@
     {
      "entry_date": "2026-11-05",
      "pnl_pct": 0.20965,
-     "shares": 130.5489,
+     "shares": 130.5488,
      "ticker": "CRWD",
      "value": 0.0,
      "weight": 0.0
@@ -1035,7 +1035,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 158977.07,
+   "cash": 158977.02,
    "trades_today": []
   },
   "momAB-safe": {
@@ -1043,8 +1043,8 @@
    "live_since": "2026-09-04",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 169359.77,
-   "total_return": 15.935977,
+   "value": 169359.71,
+   "total_return": 15.935971,
    "positions": [
     {
      "entry_date": "2026-09-10",
@@ -1057,7 +1057,7 @@
     {
      "entry_date": "2026-09-24",
      "pnl_pct": -0.605888,
-     "shares": 256.0088,
+     "shares": 256.0087,
      "ticker": "SNDK",
      "value": 0.0,
      "weight": 0.0
@@ -1073,7 +1073,7 @@
     {
      "entry_date": "2026-10-22",
      "pnl_pct": 0.104211,
-     "shares": 175.3617,
+     "shares": 175.3616,
      "ticker": "CRWD",
      "value": 0.0,
      "weight": 0.0
@@ -1081,7 +1081,7 @@
     {
      "entry_date": "2026-11-05",
      "pnl_pct": 0.20965,
-     "shares": 130.5489,
+     "shares": 130.5488,
      "ticker": "CRWD",
      "value": 0.0,
      "weight": 0.0
@@ -1111,7 +1111,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 169359.77,
+   "cash": 169359.71,
    "trades_today": []
   },
   "momAB-good": {
@@ -1119,8 +1119,8 @@
    "live_since": "2026-09-04",
    "start": "2020-01-02",
    "as_of": "2026-12-29",
-   "value": 77281.78,
-   "total_return": 6.728178,
+   "value": 77281.77,
+   "total_return": 6.728177,
    "positions": [
     {
      "entry_date": "2026-09-10",
@@ -1187,7 +1187,7 @@
      "weight": 0.0
     }
    ],
-   "cash": 77281.78,
+   "cash": 77281.77,
    "trades_today": []
   },
   "CrCon": {
@@ -2114,7 +2114,7 @@
      "pnl_pct": 0.272802,
      "shares": 35.4113,
      "ticker": "PLTR",
-     "value": 7384.32,
+     "value": 7384.31,
      "weight": 0.1117
     },
     {
@@ -2134,7 +2134,7 @@
      "weight": 0.1044
     }
    ],
-   "cash": 3361.7,
+   "cash": 3361.71,
    "trades_today": []
   }
  }
